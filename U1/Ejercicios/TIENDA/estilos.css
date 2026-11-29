@@ -3,13 +3,6 @@
     box-sizing: border-box;
 }
 
-footer {
-    background-color: #4CAF50;
-    color: white;
-    text-align: center;
-    font-size: 0.9rem;
-}
-
 body { 
     margin: 0;
     min-height: 100vh;
@@ -35,18 +28,7 @@ nav a {
 main h1 { 
    text-align: center;
 }
-
-.tarjeta-de-producto { 
-    border: 2px;
-    border-style: round; 
-    padding: 20px;
-    max-width: 300px,
-    text-align: center;
-    align-items: center;
-    background-color: #f9f9f9;
-    
-}
-
+ 
 main {
     flex: 1;
     padding: 0 2rem 2rem 2rem;
@@ -54,6 +36,7 @@ main {
 
 .contenedor-principal {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
 }
@@ -64,15 +47,24 @@ header img {
     margin-right: 15px;
 
 }
-
+.tarjeta {
+    border: 2px;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    align-items: center;
+    background-color: #f9f9f9;
+}
 .tarjeta img {
    max-width: 75%;
    border-radius: 10px;
 }
 
 nav ul {
-    list-style-type:none;
+    list-style-type: none ;
     display: flex;
+    flex-direction: row;
     justify-content: center;
     gap: 30px;
 }
@@ -83,10 +75,19 @@ nav ul {
 }
 
 
-.contenedor-tarjetas-productos { 
+.contenedor-tarjetas-productos {     
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 
-display: flex;
-flex-wrap:wrap;
-justify-content: center;
+}
 
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    font-size: 0.9rem;
 }
