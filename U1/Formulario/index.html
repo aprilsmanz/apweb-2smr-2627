@@ -1,4 +1,4 @@
-<!--Formulario-->
+<!--Formulario nueva incidencia-->
 
 <!DOCTYPE html>
 <html lang="es">
@@ -18,16 +18,30 @@
 
     <main> 
         <form action="procesarincidencia.php" method="post" enctype="multipart/form-data">
-            <!-- Campos del formulario -->
+            <!--FORM:crea formulario-->
+            <!--ACTION: indica a qué archivo se envían los datos-->
+            <!--METHOD POST: envía los datos-->
+            <!--ENCTYPE: permite enviar archivos e imágenes-->
+          
+            <!-- Fieldset agrupa campos del formulario -->
        
         <fieldset> 
 
             <legend>Nueva incidencia</legend>
+            <!--título-->
 
             <div class="campo">
                 <label for="profesor">Nombre del profesor: </label>
+                <!--texto que identifica el campo-->
                 <input type="text" id="profesor" name="profesor" required>
+                <!--input crea casilla para escribir
+                type text permite escribir texto
+                ID identifica el campo
+                name nombre de dato que se envía
+                required obliga rellenarlo-->
             </div>
+
+            <!-- Div agrupa elementos, class permite darles estilo a css-->
 
             <div class="campo">
                 <label for="correo">Correo electrónico: </label>
@@ -38,6 +52,19 @@
                 <label for="departamento">Departamento: </label>
                 <input type="text" id="departamento" name="departamento" required>
             </div>
+
+            <div class="campo">
+                <label for="fecha">Fecha de la incidencia: </label>
+                <input type="date" id="fecha" name="fecha" required>
+                <!--type date muestra un selector de fecha-->
+            </div>
+
+            <div class="campo">
+                <label for="hora">Hora de la incidencia: </label>
+                <input type="time" id="hora" name="hora" required>
+                <!--type time muestra un selector de hora-->
+            </div>
+
 
         </fieldset>
        
