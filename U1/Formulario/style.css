@@ -1,10 +1,5 @@
 /*Formulario*/
 
-
-img {
-    size: 10px;
-}
-
 /*Cuerpo de pag:
 
 ocupar alto disponible
@@ -32,3 +27,107 @@ Elemento de imágen del formulario display flex en columnas, separaciónd e elem
 */
 
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    /*tengo pregunta, si pongo display flex en el header img, no hace falta ponerlo en el header?? o tener un header en css directmente?*/
+    
+    /*y el display flex lo necesito siempre para poder usarlo?*/
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+/*parte superior*/
+
+header img {
+    width: 300px;
+    height: 110px;
+}
+
+main {
+    padding: 2rem;
+    flex: 1;
+}
+
+/*sigo sin entender el flex 1*/
+
+
+
+/*fieldset*/
+
+fieldset {
+    background-color: #F4F1ED;
+    color: firebrick;
+    border: 9px solid darkgoldenrod;
+    border-radius: 7px;
+    width: 400px;
+}
+
+legend {
+    color: darkblue;
+    font-weight: bold;
+}   
+
+
+.campo {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.imagen {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.imagen-incidencia {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.botones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 5px;
+} /*no se porque me sale rayas azules*/
+
+
+header footer h3 {
+    color: #F7C600;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+.redes img {
+    width: 48px;
+    height: 48px;
+}
