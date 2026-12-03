@@ -1,3 +1,32 @@
 /*Formulario*/
 
 
+img {
+    size: 10px;
+}
+
+/*Cuerpo de pag:
+
+ocupar alto disponible
+sin márgenes
+box-sizing: border-box
+
+
+columnas flex
+
+Cabecera: 
+Alianción horizontal centrado 
+alineación vertical centrado
+padding 1rem
+img ancho 300px 
+altura 110px
+
+
+contenido principal:  padding 2rem
+flex 1
+
+
+campos: color con fondo, texto tambien, color de borde, estilo de borde grosor de 9px, radio 7px, ancho 400px, leyenda color texto, estilo negrita, elemeto formulario , display flex en filas, separaión entre elementos, 10px, alineación vertical centrada. Margen inferior 8px. 
+
+Elemento de imágen del formulario display flex en columnas, separaciónd e elemntos 10px, pide de pagina, color, alineación centrado de texto. padding, cabecera h3, color, enlaces color y eliminar el subrayado de lso enlaces. Imgs de redes sociales anchura 48, altura 48px 
+*/

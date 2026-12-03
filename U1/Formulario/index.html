@@ -30,7 +30,7 @@
             <legend>Nueva incidencia</legend>
             <!--título-->
 
-            <div class="campo">
+            <div class="profesor">
                 <label for="profesor">Nombre del profesor: </label>
                 <!--texto que identifica el campo-->
                 <input type="text" id="profesor" name="profesor" required>
@@ -43,28 +43,45 @@
 
             <!-- Div agrupa elementos, class permite darles estilo a css-->
 
-            <div class="campo">
+            <div class="correo">
                 <label for="correo">Correo electrónico: </label>
                 <input type="email" id="correo" name="correo" required>
             </div>
 
-            <div class="campo">
+            <div class="departamento">
                 <label for="departamento">Departamento: </label>
                 <input type="text" id="departamento" name="departamento" required>
             </div>
 
-            <div class="campo">
+            <div class="fecha">
                 <label for="fecha">Fecha de la incidencia: </label>
                 <input type="date" id="fecha" name="fecha" required>
                 <!--type date muestra un selector de fecha-->
             </div>
 
-            <div class="campo">
+            <div class="hora">
                 <label for="hora">Hora de la incidencia: </label>
                 <input type="time" id="hora" name="hora" required>
                 <!--type time muestra un selector de hora-->
             </div>
 
+            <div class="descripcion">
+                <label for="descripcion">Descripción de la incidencia: </label>
+                <textarea id="descripcion" name="descripcion" required></textarea>
+                <!--textarea crea un área de texto para escribir varias líneas-->
+            </div>
+
+            <div class="imagen">
+                <label for="imagen">Adjuntar imagen: </label>
+                <input type="file" id="imagen" name="imagen" accept="image/*">
+                <!--type file permite adjuntar un archivo-->
+            </div>
+
+            <div class="botones">
+                <button type="submit">Enviar incidencia</button>
+                
+                <button type="reset">Limpiar</button>
+            </div>  
 
         </fieldset>
        
@@ -72,8 +89,37 @@
 
     </main>
 
+    
+    
+    
+    
     <footer>
+        <h3>Síguenos en nuestras redes sociales</h3>
 
+        <div class="redes"> 
+
+            <a href="https://www.facebook.com/CPIFPAlanTuring" target="_blank"> 
+                <img src="imágenes/icons8-facebook-48.png" alt="Facebook">
+            </a>
+
+            <a href="https://twitter.com/AlanTuringCPIFP" target="_blank"> 
+                <img src="imágenes/icons8-twitter-48.png" alt="Twitter">
+            </a>
+
+            <a href="https://www.instagram.com/cpifpalan_turing/" target="_blank"> 
+                <img src="imágenes/icons8-instagram-48.png" alt="Instagram">
+            </a>
+
+            <a href="https://www.youtube.com/@cpifpalanturing" target="_blank"> 
+                <img src="imágenes/icons8-youtube-48.png" alt="YouTube">
+            </a>
+
+            <a href="https://www.fpalanturing.es/" target="_blank"> 
+                <img src="imágenes/icons8-website-48.png" alt="Web">  
+            </a>
+
+        
+        </div>
     </footer>
 
 
